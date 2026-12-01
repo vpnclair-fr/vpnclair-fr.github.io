@@ -78,12 +78,11 @@ Le meilleur premier choix n'est pas le VPN qui promet le plus, mais celui qui li
 Transparence : cette page peut recevoir une commission après un achat. Les mesures, les prix fournis par les marchands et le test nécessaire sur votre appareil restent présentés séparément.
 
 <!-- NEWS_START -->
-#### 1 décembre 2026 : actualités VPN, confidentialité et cybersécurité
-- **ExpressVPN est disponible sur les appareils Amazon Vega OS compatibles** : les utilisateurs de Fire TV, dont le Fire TV Stick 4K Select, peuvent installer l'app depuis l'Amazon Appstore et piloter la connexion avec la télécommande. [Annonce officielle](https://www.expressvpn.com/blog/expressvpn-amazon-vega-os/)
-- **Vega OS peut envoyer quelques requêtes DNS hors du tunnel VPN** : ExpressVPN précise qu'il s'agit d'un comportement du système affectant les apps VPN en général ; le trafic chiffré reste protégé, mais cette limite doit être connue. [Note officielle](https://www.expressvpn.com/support/troubleshooting/dns-queries-vega-os/)
-- **Proton VPN publie en bêta un nouveau cœur de protocoles** : Proton Protocols peut être testé sur Windows, Android, iOS/iPadOS et Linux, avec pour objectifs la stabilité, la résistance à la censure et un développement multiplateforme plus rapide. [Publication officielle](https://protonvpn.com/blog/introducing-proton-protocols)
-- **ExpressVPN publie son rapport de transparence du premier semestre 2026** : selon l'entreprise, aucune demande n'a entraîné la divulgation d'activité VPN ou de journaux de connexion ; sur 392 signalements de sécurité, 42 rapports uniques ont été jugés valides. [Rapport officiel](https://www.expressvpn.com/blog/transparency-report-h1-2026/)
-- **Mullvad Android 2026.9-beta1 ajoute le multihop conditionnel** : la bêta introduit une carte interactive, le multihop automatique lorsque les réglages l'exigent et une recherche améliorée ; ce n'est pas encore une version stable générale. [Journal officiel](https://github.com/mullvad/mullvadvpn-app/blob/main/android/CHANGELOG.md)
+#### 1er décembre 2026 : actualités VPN, confidentialité et cybersécurité
+- **Quad9 arrête son service DNS en France** : Depuis le 24 novembre, Quad9 refuse les requêtes des utilisateurs français. Si vous avez configuré Quad9 manuellement, vérifiez les paramètres DNS de votre navigateur ou de votre appareil en cas de problèmes de navigation. [Communiqué de Quad9](https://quad9.net/fr/news/blog/quad9-service-deactivation-in-france/)
+- **Firefox 161 ajoute des règles VPN par site** : Sur ordinateur et là où le service est proposé, le VPN intégré peut être activé ou désactivé automatiquement pour certains sites. Le reste des applications de l'appareil n'est pas couvert. [Annonce de Mozilla](https://blog.mozilla.org/en/firefox/firefox-161-updates/)
+- **L'extension Firefox de Proton VPN corrige des déconnexions** : La version 1.3.11, sortie le 22 novembre, corrige un problème rare de fermeture de session. Ce correctif concerne l'extension, pas l'application VPN. [Historique des versions](https://addons.mozilla.org/en-GB/firefox/addon/proton-vpn-firefox-extension/versions/)
+- **ExpressVPN arrive sur les Fire TV compatibles avec Vega OS** : L'app est disponible dans l'Amazon Appstore sur les appareils compatibles, dont le Fire TV Stick 4K Select. Certaines requêtes DNS peuvent toutefois circuler hors du tunnel. [Annonce](https://www.expressvpn.com/blog/expressvpn-amazon-vega-os/) · [Note sur le DNS](https://www.expressvpn.com/support/troubleshooting/dns-queries-vega-os/)
 <!-- NEWS_END -->
 
 
