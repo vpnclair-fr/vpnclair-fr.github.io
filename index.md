@@ -825,6 +825,14 @@ Testez le fournisseur avec les services que vous utilisez vraiment, puis jugez s
 Ces tutoriels pas à pas vous guident pour télécharger, installer et connecter sur les appareils courants. Exemples Windows/Mac, mais similaire sur Android/iOS/Linux — téléchargez juste depuis le store officiel ou site. Liens = nos affiliés exclusifs pour les meilleures offres.
 
 ### Tutoriel installation StrongVPN
+
+<!-- YOUTUBE_TUTORIAL_FR_STRONGVPN_START -->
+<div style="position:relative;width:100%;padding-top:56.25%;margin:1rem 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/RIl2IpEnlk4" title="Configurer StrongVPN sous Windows" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p><a href="https://youtu.be/RIl2IpEnlk4">Regarder sur YouTube: Configurer StrongVPN sous Windows</a></p>
+<!-- YOUTUBE_TUTORIAL_FR_STRONGVPN_END -->
+
 Après achat via notre lien, connectez-vous au dashboard compte pour télécharger.
 
 #### Étape 1 : Téléchargez depuis le site officiel
@@ -844,6 +852,14 @@ Utilisez « Meilleur emplacement disponible » pour auto-rapide, ou choisissez m
 <img src="./image/strong/3.PNG" alt="Sélection serveur StrongVPN" width="1000"/>
 
 ### Tutoriel installation ExpressVPN
+
+<!-- YOUTUBE_TUTORIAL_FR_EXPRESSVPN_START -->
+<div style="position:relative;width:100%;padding-top:56.25%;margin:1rem 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/Bfxhy7-tcPE" title="Configurer ExpressVPN sous Windows" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p><a href="https://youtu.be/Bfxhy7-tcPE">Regarder sur YouTube: Configurer ExpressVPN sous Windows</a></p>
+<!-- YOUTUBE_TUTORIAL_FR_EXPRESSVPN_END -->
+
 Setup premium — apps ultra propres.
 
 #### Étape 1 : Achetez & Obtenez code d’activation
@@ -864,6 +880,14 @@ Cliquez gros bouton power — défaut « Smart Location » (le plus rapide). Pas
 <img src="./image/exp/7.PNG" alt="ExpressVPN connecté" width="1000"/>
 
 ### Tutoriel installation Surfshark
+
+<!-- YOUTUBE_TUTORIAL_FR_SURFSHARK_START -->
+<div style="position:relative;width:100%;padding-top:56.25%;margin:1rem 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/PnoNWh6lzBY" title="Configurer Surfshark sous Windows" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p><a href="https://youtu.be/PnoNWh6lzBY">Regarder sur YouTube: Configurer Surfshark sous Windows</a></p>
+<!-- YOUTUBE_TUTORIAL_FR_SURFSHARK_END -->
+
 Appareils illimités — favori famille.
 
 #### Étape 1 : Téléchargez & Installez
@@ -880,6 +904,14 @@ Cliquez « Quick-connect » ou choisissez dans sidebar (Fastest Server auto-choi
 <img src="./image/surfshark/7.png" alt="Surfshark connecté" width="1000"/>
 
 ### Tutoriel installation FlowVPN
+
+<!-- YOUTUBE_TUTORIAL_FR_FLOWVPN_START -->
+<div style="position:relative;width:100%;padding-top:56.25%;margin:1rem 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/4R1AsJ5ou0w" title="Configurer FlowVPN sous Windows" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p><a href="https://youtu.be/4R1AsJ5ou0w">Regarder sur YouTube: Configurer FlowVPN sous Windows</a></p>
+<!-- YOUTUBE_TUTORIAL_FR_FLOWVPN_END -->
+
 Utile pour tester avec un essai 3 jours.
 
 #### Étape 1 : Téléchargez
