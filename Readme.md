@@ -37,7 +37,9 @@ S'il réussit, son coût plus faible devient un avantage concret. S'il échoue, 
 | DAZN / beIN Sports | Démarrage du direct, latence, heure de match et reprise après changement | Privilégier la stabilité au pic de vitesse |
 | Hôtel, gare, aéroport ou café | Portail captif, connexion VPN ensuite, veille et changement de réseau | La reconnexion doit être prévisible avant d'utiliser mail, paiement ou travail |
 
-En voyage dans l'Union européenne, la portabilité d'un abonnement et les droits du programme peuvent compter autant que l'IP. Un VPN ne crée ni compte français, ni moyen de paiement local, ni droit de diffusion.
+**Un abonnement français en voyage dans l'UE ?** Pour un séjour temporaire dans un autre pays de l'Union, commencez par ouvrir votre service payant sans VPN. La [portabilité européenne](https://europa.eu/youreurope/citizens/consumers/internet-telecoms/access-online-content-abroad/index_fr.htm) permet d'utiliser un abonnement éligible dans les mêmes conditions qu'en France. Les services gratuits ne sont pas soumis à la même obligation.
+
+Si un replay fonctionne mais pas le direct, notez le programme, l'heure et le message d'erreur avant de changer de serveur ou d'acheter un abonnement. Un VPN ne modifie ni les droits de diffusion ni les droits associés à votre compte.
 
 ## Prix en euros et durée réelle
 
